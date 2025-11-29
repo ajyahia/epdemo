@@ -1,0 +1,1 @@
+<?php /**PATH I:\backend\lms\resources\views/errors/403.blade.php ENDPATH**/ ?>
